@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Student Portal</h2>
+
+            <ul>
+                <li class="active">
+                    <a href="#dashboard">Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="#addStudent">Add Student</a>
+                </li>
+
+                <li>
+                    <a href="#viewStudents">View Students</a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <p>Student Management System</p>
+                <small>Version 1.0</small>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="page-header" id="dashboard">
+
+                <div>
+                    <h1>Student Management Dashboard</h1>
+                    <p>Manage your student records easily.</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span>Admin</span>
+                </div>
+
+            </header>
+
+           
+<!-- Dashboard Cards -->
+<section class="stats-container">
+
+    <div class="stat-card">
+        <h3>Total Students</h3>
+        <h2 id="totalStudents">0</h2>
+        <p>Registered students</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Courses</h3>
+        <h2 id="totalCourses">0</h2>
+        <p>Different courses</p>
+    </div>
+
+</section>
+           
+            
+            <!-- Add Student Form -->
+            <section class="form-section" id="addStudent">
+
+                <h2>Add New Student</h2>
+
+                <p class="section-description">
+                    Enter the student details below.
+                </p>
+
+                <form id="studentForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="roll">Roll Number</label>
+                            <input
+                                type="text"
+                                id="roll"
+                                placeholder="Enter roll number"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name">Student Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter student name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="course">Course</label>
+                            <input
+                                type="text"
+                                id="course"
+                                placeholder="Enter course"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="Enter 10-digit phone number"
+                                pattern="[0-9]{10}"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="add-button">
+                        + Add Student
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- Student Records -->
+            <section class="table-section" id="viewStudents">
+
+                <div class="table-header">
+
+                    <div>
+                        <h2>Student Records</h2>
+
+                        <p class="section-description">
+                            Search and manage student information.
+                        </p>
+                    </div>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by name or roll number">
+
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Roll Number</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Course</th>
+                                <th>Phone</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="studentTable">
+                            <!-- JavaScript adds student records here -->
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer>
+                <p>
+                    Student Management System |
+                    Built with Java, HTML, CSS and JavaScript
+                </p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+</html>
